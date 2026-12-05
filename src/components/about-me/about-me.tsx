@@ -61,7 +61,7 @@ export default function AboutMe() {
 						About Me <Info aria-hidden="true" />
 					</h2>
 					<p>
-						I&apos;m a <span>designer-turned-developer</span> who&apos;s passionate about web <span>development</span>, visual <span>design</span>, user <span>experience</span>, and <span>videography</span>.
+						I&apos;m a <span>designer-turned-developer</span> who&apos;s passionate about web <span>development</span>, visual <span>design</span>, technical <span>education</span>, user <span>experience</span>, and <span>videography</span>.
 					</p>
 				</div>
 

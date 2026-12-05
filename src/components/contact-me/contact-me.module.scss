@@ -24,29 +24,15 @@
             align-items: center;
             justify-content: center;
 
-            a {
-                display: block;
-                text-align: center;
-
-                &>svg {
-                    display: block;
-                    margin: 0 auto;
-                }
-            }
-
             &__text {
                 color: #6B6B6B;
                 font-size: 14px;
             }
 
             &__email-link {
+                @include primary-cta;
                 width: fit-content;
-                font-size: 18px;
-                font-weight: 600;
-                color: $primary-color;
-                text-decoration: underline;
-                text-underline-offset: 3px;
-                text-decoration-thickness: 1.5px;
+                text-decoration: none;
             }
 
             form {

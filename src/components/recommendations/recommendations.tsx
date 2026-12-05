@@ -2,7 +2,7 @@
 
 import styles from "./recommendations.module.scss";
 import useEmblaCarousel from "embla-carousel-react";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, MessageSquareQuote } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 
 export default function Recommendations() {
@@ -115,7 +115,7 @@ export default function Recommendations() {
 		<section className={styles["recommendations"]}>
 			<div className={styles["recommendations__content"]}>
 				<div className={styles["recommendations__content__heading"]}>
-					<h2>Recommendations</h2>
+					<h2>Recommendations <MessageSquareQuote aria-hidden="true" /></h2>
 				</div>
 
 				<div ref={emblaRef} className={styles["recommendations__content__carousel"]} style={carouselHeight ? { height: `${carouselHeight}px` } : undefined}>

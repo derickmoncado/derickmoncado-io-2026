@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { History } from "lucide-react";
 import styles from "./recent-content.module.scss";
 
 type RecentVideo = {
@@ -95,7 +96,7 @@ export default function RecentContent({
 	return (
 		<section className={sectionClassName}>
 			<div className={styles["recent-content__heading"]}>
-				<h2>{title}</h2>
+				<h2>{title} <History aria-hidden="true" /></h2>
 			</div>
 			<div className={styles["recent-content__videos"]}>
 				{status === "loading" && <p>Loading videos...</p>}

@@ -8,7 +8,7 @@ import { House, ChevronRight, CircleUser, Mail, Linkedin, Instagram, Youtube, Ar
 import CodecademyPromo from "@/components/codecademy-promo/codecademy-promo";
 
 const SECTION_HASHES = ["#home", "#about-me", "#downloads", "#contact-me"] as const;
-const PROFILE_TITLES = ["Software Engineer", "Visual Designer", "Creator"] as const;
+const PROFILE_TITLES = ["Software Engineer", "Developer Advocate", "Visual Designer", "Creator"] as const;
 const PROFILE_TITLE_INTERVAL = 6000;
 
 export default function Navigation() {

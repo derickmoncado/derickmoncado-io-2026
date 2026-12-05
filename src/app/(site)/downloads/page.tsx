@@ -67,7 +67,7 @@ export default function DownloadsPage() {
 			<Downloads />
 
 			<section className={styles["examples"]}>
-				<h2>Examples</h2>
+				<h2>Examples <FileText aria-hidden="true" /></h2>
 				<p>
 					These are what you will get. All are <span>fully editable</span> and optimized for ATS scanners in job application systems like <em>Workday</em>. Download now with the form above!
 				</p>
@@ -90,3 +90,4 @@ export default function DownloadsPage() {
 		</>
 	);
 }
+import { FileText } from "lucide-react";

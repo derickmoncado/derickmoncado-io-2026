@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail } from "lucide-react";
+import { Mail, Send } from "lucide-react";
 import styles from "./contact-me.module.scss";
 
 export default function ContactMe() {
@@ -8,12 +8,12 @@ export default function ContactMe() {
 		<section className={styles["contact-me"]} id="contact-me">
 			<div className={styles["contact-me__content"]}>
 				<div className={styles["contact-me__content__heading"]}>
-					<h2>Contact Me</h2>
+					<h2>Contact Me <Mail aria-hidden="true" /></h2>
 				</div>
 
 				<div className={styles["contact-me__content__form"]}>
 					<a className={styles["contact-me__content__form__email-link"]} href="mailto:hello@derickmoncado.io">
-						<Mail /> hello@derickmoncado.io
+						hello@derickmoncado.io <Send aria-hidden="true" />
 					</a>
 					{/* <form>
 						<div className={styles["field-group"]}>

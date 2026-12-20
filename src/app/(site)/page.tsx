@@ -16,7 +16,6 @@ export default function Home() {
 			<Downloads />
 			<RecentContent />
 			<Recommendations />
-			<HireMe />
 			<ContactMe />
 		</>
 	);

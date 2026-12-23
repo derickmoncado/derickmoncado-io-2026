@@ -11,9 +11,9 @@ export default function Hero() {
 				<div className={styles["hero__content__details"]}>
 					<div className={styles["hero__content__details__collab"]}>
 						<p className={styles.status}>
-							<span></span>Open to Work / Collabs
+							<span></span>Open to Collabs
 						</p>
-						<p>last updated July 2026</p>
+						<p>last updated Dec 2026</p>
 					</div>
 					<div className={styles["hero__content__details__text"]}>
 						<h1>Hey, I’m Derick</h1>

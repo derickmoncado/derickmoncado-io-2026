@@ -5,7 +5,7 @@ import Link from "next/link";
 import styles from "./page.module.scss";
 import ContactMe from "@/components/contact-me/contact-me";
 import Footer from "@/components/footer/footer";
-import { ChevronLeft } from "lucide-react";
+import { ChevronLeft, MapPin } from "lucide-react";
 import RecentContent from "@/components/recent-content/recent-content";
 import Downloads from "@/components/downloads/downloads";
 import CodecademyPromo from "@/components/codecademy-promo/codecademy-promo";
@@ -29,6 +29,9 @@ export default function LinkInBioPage() {
 					<div className={styles["links__content__hero__headline"]}>
 						<h1>@derickmoncado</h1>
 						<p>Developer, Designer, and Creator</p>
+						<p>
+							<MapPin size={16} aria-hidden="true" /> Los Angeles
+						</p>
 					</div>
 				</div>
 

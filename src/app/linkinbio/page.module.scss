@@ -88,7 +88,7 @@
             }
 
             &__headline {
-                margin-bottom: 30px;
+                margin-bottom: 35px;
 
                 h1 {
                     font-size: 30px;
@@ -99,9 +99,20 @@
                 p {
                     letter-spacing: -0.8px;
                     font-weight: 500;
+                    color: #fff;
 
-                    span {
-                        color: #858585;
+                    &:last-child {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 4px;
+                        font-weight: normal;
+                        margin-top: 4px;
+                        color: $secondary-color;
+
+                        svg {
+                            flex-shrink: 0;
+                        }
                     }
                 }
             }

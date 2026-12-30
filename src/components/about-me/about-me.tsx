@@ -1,6 +1,6 @@
 "use client";
 
-import { Linkedin, Instagram, Youtube, AtSign, RefreshCw, Info } from "lucide-react";
+import { Linkedin, Instagram, Youtube, AtSign, RefreshCw, Info, MapPin } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import TechStack, { type TechStackIcon } from "@/components/tech-stack/tech-stack";
@@ -131,7 +131,12 @@ export default function AboutMe() {
 							</ul>
 						</div>
 						<div className={styles["about-me__content__details__para2__image"]}>
-							<Image className={styles["about-me__content__details__para2__image__media"]} src="/images/headshot.jpg" alt="Derick Moncado" fill sizes="(min-width: 1350px) 40vw, 100vw" />
+							<div className={styles["about-me__content__details__para2__image__frame"]}>
+								<Image className={styles["about-me__content__details__para2__image__media"]} src="/images/headshot.jpg" alt="Derick Moncado" fill sizes="(min-width: 1350px) 40vw, 100vw" />
+							</div>
+							<p className={styles["about-me__content__details__para2__image__location"]}>
+								<MapPin size={16} aria-hidden="true" /> Los Angeles
+							</p>
 						</div>
 					</div>
 					<section className={styles["about-me__content__fun-facts"]} aria-label="Random fun facts about me">

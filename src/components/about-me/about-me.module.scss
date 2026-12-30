@@ -120,26 +120,46 @@
                 }
 
                 &__image {
-                    background: #e9eaef;
-                    @include borders;
-                    border-radius: 30px;
-                    position: relative;
-                    overflow: hidden;
-                    height: 380px;
                     width: 100%;
-                    aspect-ratio: 3 / 4;
-
-                    @media (width >=768px) {
-                        height: 650px;
-                    }
 
                     @media (width >=1350px) {
                         width: 34%;
-                        height: 300px;
                     }
 
-                    @media (width >=1500px) {
-                        height: 250px;
+                    &__frame {
+                        background: #e9eaef;
+                        @include borders;
+                        border-radius: 30px;
+                        position: relative;
+                        overflow: hidden;
+                        height: 380px;
+                        width: 100%;
+                        aspect-ratio: 3 / 4;
+
+                        @media (width >=768px) {
+                            height: 650px;
+                        }
+
+                        @media (width >=1350px) {
+                            height: 300px;
+                        }
+
+                        @media (width >=1500px) {
+                            height: 250px;
+                        }
+                    }
+
+                    p#{&}__location {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 4px;
+                        margin: 12px 0 0;
+                        color: $secondary-color;
+
+                        svg {
+                            flex-shrink: 0;
+                        }
                     }
 
                     &__media {
